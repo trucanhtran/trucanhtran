@@ -12,6 +12,7 @@ Strong in test automation, security patching and CI with GitHub Actions.
 [💼 LinkedIn](https://www.linkedin.com/in/anhtructran/) ·
 [🏅 AWS certification](https://www.credly.com/badges/cf88fdfc-c50c-4af0-a5b3-a728df590e4c/public_url) ·
 [📄 CV (PDF)](https://trucanhtran.github.io/assets/cv/CV_Tran_Thi_Truc_Anh_Ruby_on_Rails_Developer_2026.pdf) ·
+[💻 Work account @trucanhtranit](https://github.com/trucanhtranit) ·
 [📫 Email](mailto:anhtructran111@gmail.com)
 
 ![Ruby](https://img.shields.io/badge/ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
@@ -61,7 +62,9 @@ Strong in test automation, security patching and CI with GitHub Actions.
 
 ### 💼 Experience
 
-- **ITviec** — Middle Ruby on Rails Developer · 11/2023 – present
+- **ITviec** — Middle Ruby on Rails Developer · 11/2023 – present\
+  Work account: [@trucanhtranit](https://github.com/trucanhtranit) — 600+ merged PRs in a private repository;
+  contributions are shown on that profile
 - **FPT Telecom** — Full-stack Developer · 09/2021 – 10/2023
   (internal tools: issue & KPI management, IT service management, call-record reporting)
 
