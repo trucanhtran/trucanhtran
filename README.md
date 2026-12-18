@@ -1,61 +1,87 @@
-# Hi 👋, **I'm Trúc Anh**
+# Hi, I'm Trúc Anh 👋
 
-<br />
+**Ruby on Rails Developer · AWS Certified Solutions Architect – Associate**\
+📍 Ho Chi Minh City, Vietnam
 
-I am a passionate **Full Stack Developer** from **VietNam** with overall 2+ years of experience in web technologies.
+Ruby on Rails developer with 5+ years in software development, including 3+ years building
+[ITviec](https://itviec.com), one of Vietnam's leading IT job platforms. Delivered 600+ merged pull requests
+across employer APIs, AI-powered recruiting features, access control and personal data protection.
+Strong in test automation, security patching and CI with GitHub Actions.
 
-- 🔭 I’m currently working on full-stack projects using React library on the front-end and Ruby on Rails on the back-end.
-- 🌱 I’m currently learning NextJS, TypeScript, Docker and CSS frameworks (Tailwind).
-- 💬 Ask me _anything_ about `Technology`
-- 📫 <a href="mailto:anhtructran111@gmail.com">Send an email</a>
-- 😄 Pronouns: Her
-- ⚡ Fun fact: I love read book and cat.
+[🌐 Portfolio](https://trucanhtran.github.io) ·
+[💼 LinkedIn](https://www.linkedin.com/in/anhtructran/) ·
+[🏅 AWS certification](https://www.credly.com/badges/cf88fdfc-c50c-4af0-a5b3-a728df590e4c/public_url) ·
+[📄 CV (PDF)](https://trucanhtran.github.io/assets/cv/CV_Tran_Thi_Truc_Anh_Ruby_on_Rails_Developer_2026.pdf) ·
+[📫 Email](mailto:anhtructran111@gmail.com)
 
-#### Languages
+![Ruby](https://img.shields.io/badge/ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/rails_8-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white)
+![Hotwire](https://img.shields.io/badge/hotwire-FFE801?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Sidekiq](https://img.shields.io/badge/sidekiq-B1003E?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/react-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github_actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+[![AWS Certified Solutions Architect – Associate](https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=for-the-badge)](https://www.credly.com/badges/cf88fdfc-c50c-4af0-a5b3-a728df590e4c/public_url)
 
-![Ruby](https://img.shields.io/badge/ruby-306998?&logo=ruby&style=for-the-badge&logoColor=FFE873)
-![JavaScript](https://img.shields.io/badge/javascript-323330?&style=for-the-badge&logo=javascript&logoColor=F0DB4F)
-![CSS](https://img.shields.io/badge/css-ff722b?&style=for-the-badge&logo=css&logoColor=ffffff)
-![HTML5](https://img.shields.io/badge/html5-ff722b?&style=for-the-badge&logo=html5&logoColor=ffffff)
-![SQL](https://img.shields.io/badge/sql-0064a5?&style=for-the-badge&logo=postgresql&logoColor=ffffff)
+---
 
-#### Frameworks & Libraries
+### 🔭 What I work on at ITviec
 
-![Rails](https://img.shields.io/badge/rails-3c873a?&style=for-the-badge&logo=rails&logoColor=ffffff)
-![React](https://img.shields.io/badge/react-20232a?&style=for-the-badge&logo=react&logoColor=61dafb)
-![NodeJS](https://img.shields.io/badge/node.js-3c873a?&style=for-the-badge&logo=node.js&logoColor=ffffff)
-![Express](https://img.shields.io/badge/express-222222?&style=for-the-badge&logo=express&logoColor=ffffff)
-![NextJS](https://img.shields.io/badge/nextjs-222222?&style=for-the-badge&logo=nextjs&logoColor=ffffff)
-![Tailwind](https://img.shields.io/badge/tailwind-161d2d?&style=for-the-badge&logo=tailwindcss&logoColor=16becb)
-![Bootstrap](https://img.shields.io/badge/bootstrap-8713fa?&style=for-the-badge&logo=bootstrap&logoColor=ffffff)
-![jQuery](https://img.shields.io/badge/jquery-333333?&style=for-the-badge&logo=jquery&logoColor=7ACEF4)
-![Docker](https://img.shields.io/badge/docker-ff722b?&style=for-the-badge&logo=docker&logoColor=ffffff)
+- **Employer API & CRM** — the public Jobs API for employers and its developer documentation;
+  Microsoft Dynamics 365 CRM integration that syncs leads, purchase orders, opportunities and jobs.
+- **AI-powered recruiting** — features for AI Match, Talent Finder and Talent Connect: AI CV scanning that
+  removes duplicate and fabricated employment history, batch delivery of matched CVs to employers, and an
+  employer–candidate invitation chat with email and SMS notifications.
+- **Access control & data privacy** — group-based authorization for the employer portal with CanCanCan,
+  rolled out behind Flipper feature flags; a consent-document flow to comply with Vietnam's personal data
+  protection regulations.
+- **Test automation & CI/CD** — Capybara/Selenium system tests for 35+ feature areas; GitHub Actions
+  pipelines with coverage reports, Slack alerts and a daily bundle-audit vulnerability scan.
+- **Security** — Dependabot owner: triage alerts and patch vulnerable gems and npm packages; moved
+  hard-coded credentials out of Git.
+- **AI-assisted development** — custom Claude Code agents and skills that automate system-test writing and
+  Dependabot triage. All AI-generated code is reviewed before merge.
 
-<br/>
+### 🛠️ Tech stack
 
-<a href="https://github.com/trucanhtran">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trucanhtran&layout=compact&langs_count=9&show_icons=true&theme=prussian&hide_border=true&text_color=ffffff" width="500" />
-</a>
-<br />
-<br />
-<a href="https://github.com/trucanhtran">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=trucanhtran&show_icons=true&theme=prussian&hide_border=true&text_color=ffffff" width="500" />
-</a>
-<a href="https://github.com/trucanhtran">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=trucanhtran&theme=prussian&hide_border=true&text_color=ffffff" width="500" />
-</a>
-<br />
-<br />
-<a href="https://github.com/trucanhtran">
+| | |
+|---|---|
+| **Backend** | Ruby, Ruby on Rails, RESTful API, Sidekiq, Devise, CanCanCan |
+| **Frontend** | Hotwire (Turbo, Stimulus), JavaScript, TypeScript, ReactJS, HTML, CSS/SCSS |
+| **Databases & search** | PostgreSQL, MySQL, Redis, Elasticsearch |
+| **Testing** | Minitest, Capybara, Selenium, SimpleCov |
+| **Cloud & DevOps** | AWS (S3), Docker, GitHub Actions, Capistrano |
+| **Security** | Brakeman, bundle-audit, Dependabot, OWASP Top 10 |
+| **Analytics** | Mixpanel, Google Tag Manager, Kibana |
+| **Tools** | Git, GitHub, Jira, Figma, Claude Code |
 
-![TrucAnh's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=trucanhtran&theme=tokyo-night&hide_border=true&text_color=ffffff"&color=708090&point=24292e&area=true&hide_border=true)
+### 💼 Experience
 
-</a>
-<br />
-<br />
+- **ITviec** — Middle Ruby on Rails Developer · 11/2023 – present
+- **FPT Telecom** — Full-stack Developer · 09/2021 – 10/2023
+  (internal tools: issue & KPI management, IT service management, call-record reporting)
 
-<br />
-<hr>
-<div align="center">
- <img src="https://komarev.com/ghpvc/?username=trucanhtran&style=for-the-badge&color=orange" width="200" />
-</div>
+### 🏅 Certification
+
+- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/cf88fdfc-c50c-4af0-a5b3-a728df590e4c/public_url) — issued 10/2026, valid until 10/2029
+
+### 🎓 Education
+
+- University of Economics and Law (UEL), VNU-HCM — Bachelor's degree in E-commerce, 2018 – 2022
+
+### 📌 On GitHub
+
+- [trucanhtran.github.io](https://github.com/trucanhtran/trucanhtran.github.io) — my pixel-art portfolio
+  (HTML, CSS and JavaScript; the chibi sprites are drawn by a small Python script)
+- [ts_blog_api](https://github.com/trucanhtran/ts_blog_api) + [ts_blog_fe](https://github.com/trucanhtran/ts_blog_fe)
+  — a blog with a Rails 8.1 API and a Next.js 15 front end *(work in progress)*
+
+### 🌏 Languages
+
+Vietnamese (native) · English (limited working proficiency) · Japanese (elementary)
+
+<sub>Pronouns: she/her · Outside of code: books and cats 🐱</sub>
