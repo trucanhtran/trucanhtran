@@ -1,9 +1,9 @@
 # Hi, I'm Trúc Anh 👋
 
-**Ruby on Rails Developer · AWS Certified Solutions Architect – Associate**\
+**Ruby on Rails Developer (4+ years) · AWS Certified Solutions Architect – Associate**\
 📍 Ho Chi Minh City, Vietnam
 
-Ruby on Rails developer with 5+ years in software development, including 3+ years building
+Ruby on Rails developer with 4+ years of hands-on Ruby on Rails experience since 2021, including 3+ years building
 [ITviec](https://itviec.com), one of Vietnam's leading IT job platforms. Delivered 600+ merged pull requests
 across employer APIs, AI-powered recruiting features, access control and personal data protection.
 Strong in test automation, security patching and CI with GitHub Actions.
@@ -51,7 +51,7 @@ Strong in test automation, security patching and CI with GitHub Actions.
 
 | | |
 |---|---|
-| **Backend** | Ruby, Ruby on Rails, RESTful API, Sidekiq, Devise, CanCanCan |
+| **Backend** | Ruby, Ruby on Rails (4+ years), RESTful API, Sidekiq, Devise, CanCanCan |
 | **Frontend** | Hotwire (Turbo, Stimulus), JavaScript, TypeScript, ReactJS, HTML, CSS/SCSS |
 | **Databases & search** | PostgreSQL, MySQL, Redis, Elasticsearch |
 | **Testing** | Minitest, Capybara, Selenium, SimpleCov |
@@ -65,7 +65,7 @@ Strong in test automation, security patching and CI with GitHub Actions.
 - **ITviec** — Middle Ruby on Rails Developer · 11/2023 – present\
   Work account: [@trucanhtranit](https://github.com/trucanhtranit) — 600+ merged PRs in a private repository;
   contributions are shown on that profile
-- **FPT Telecom** — Full-stack Developer · 09/2021 – 10/2023
+- **FPT Telecom** — Full-stack Developer (Ruby on Rails) · 09/2021 – 10/2023
   (internal tools: issue & KPI management, IT service management, call-record reporting)
 
 ### 🏅 Certification
@@ -85,6 +85,7 @@ Strong in test automation, security patching and CI with GitHub Actions.
 
 ### 🌏 Languages
 
-Vietnamese (native) · English (limited working proficiency) · Japanese (elementary)
+Vietnamese (native) · English: working proficiency — daily written communication (technical docs, pull requests, code review, Jira) ·
+Japanese (elementary proficiency)
 
 <sub>Pronouns: she/her · Outside of code: books and cats 🐱</sub>
